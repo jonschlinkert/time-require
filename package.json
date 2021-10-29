@@ -1,7 +1,7 @@
 {
   "name": "time-require",
   "description": "Displays the execution time for Node.js modules loading by hooking require() calls",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "homepage": "https://github.com/jonschlinkert/time-require",
   "author": "Jon Schlinkert (https://github.com/jonschlinkert)",
@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "ansi-colors": "^4.1.1",
-    "minimist": "^1.2.0",
+    "minimist": "^1.2.5",
     "text-table": "^0.2.0"
   },
   "keywords": [
